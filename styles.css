@@ -1,0 +1,234 @@
+/*
+   Precision Print 3D Style Sheet
+   Author: Nikka Hudspeth
+   Independent Project
+*/
+
+/* Google Web Font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+/* Reset Styles */
+article, aside, body, div, footer,
+header, h1, h2, li, nav, p, ul,
+figure, figcaption, main {
+   margin: 0;
+   padding: 0;
+   border: 0;
+}
+
+/* Body */
+body {
+   background-color: #e5e5e5;
+   font-family: 'Roboto', Arial, Helvetica, sans-serif;
+   font-size: 1em;
+   line-height: 1.6;
+   color: rgb(50, 50, 50);
+}
+
+/* Main Container */
+.container {
+   max-width: 1000px;
+   margin: 0 auto;
+}
+
+/* Header */
+header {
+   background-color: #222;
+   color: white;
+   width: 100%;
+   position: fixed;
+   top: 0;
+   left: 0;
+   z-index: 100;
+   padding: 1em;
+}
+
+header h1 {
+   font-size: 2em;
+   margin-bottom: 0.5em;
+   text-shadow: 2px 2px 5px #000;
+}
+
+/* Search Box */
+input[type="search"] {
+   padding: 0.5em;
+   width: 200px;
+   margin-bottom: 1em;
+}
+
+/* Navigation */
+nav ul {
+   list-style-type: none;
+}
+
+nav li {
+   display: inline;
+   margin-right: 1em;
+}
+
+/* Link States */
+nav a:link {
+   color: white;
+   text-decoration: none;
+}
+
+nav a:visited {
+   color: lightgray;
+}
+
+nav a:hover {
+   color: orange;
+}
+
+nav a:active {
+   color: red;
+}
+
+/* Main Content */
+main {
+   margin-top: 180px;
+   padding: 20px;
+   text-align: center;
+}
+
+/* Positioning Container */
+.positioncontainer {
+   position: relative;
+   top: 180px;
+   padding: 1em;
+}
+
+/* Article Section */
+article {
+   width: 62.5%;
+   background-color: white;
+   border: 2px solid black;
+   padding: 1em;
+   box-shadow: 4px 4px 10px gray;
+   float: left;
+}
+
+/* First Letter Pseudo Element */
+article p::first-letter {
+   font-size: 1.5em;
+   font-weight: bold;
+   color: rgb(255, 102, 0);
+}
+
+/* First Line Pseudo Element */
+article p::first-line {
+   font-style: italic;
+}
+
+/* Logo Image */
+article img:first-of-type {
+   display: block;
+   width: 200px;
+   margin-bottom: 1em;
+}
+
+/* Gallery Images */
+figure {
+   display: inline-block;
+   margin: 15px;
+   text-align: center;
+}
+
+figure img {
+   width: 300px;
+   height: 250px;
+   object-fit: cover;
+   border: 2px solid #222;
+   border-radius: 8px;
+   box-shadow: 4px 4px 10px gray;
+}
+
+figcaption {
+   margin-top: 10px;
+   font-style: italic;
+   font-weight: bold;
+}
+
+/* Sidebar */
+aside {
+   width: 30%;
+   position: absolute;
+   top: 0;
+   right: 0;
+   background-color: lightgray;
+   border: 2px solid black;
+   padding: 1em;
+   box-shadow: 4px 4px 10px gray;
+}
+
+aside h2 {
+   margin-bottom: 0.5em;
+}
+
+aside p {
+   margin-bottom: 0.5em;
+}
+
+/* Bold and Italic Classes */
+.bold {
+   font-weight: bold;
+}
+
+.italic {
+   font-style: italic;
+}
+
+/* Footer */
+footer {
+   clear: both;
+   background-color: #222;
+   color: white;
+   text-align: center;
+   padding: 1em;
+   margin-top: 50px;
+}
+
+footer a {
+   color: orange;
+   text-decoration: none;
+}
+
+footer a:hover {
+   color: white;
+}
+
+/* Media Query */
+@media screen and (max-width: 768px) {
+
+   .positioncontainer {
+      top: 220px;
+   }
+
+   article,
+   aside {
+      width: 100%;
+      position: static;
+      float: none;
+      margin-bottom: 1em;
+      box-sizing: border-box;
+   }
+
+   nav li {
+      display: block;
+      margin-bottom: 0.5em;
+   }
+
+   input[type="search"] {
+      width: 90%;
+      max-width: 300px;
+   }
+
+   article img:first-of-type {
+      width: 150px;
+   }
+
+   figure img {
+      width: 90%;
+      height: auto;
+   }
+}
